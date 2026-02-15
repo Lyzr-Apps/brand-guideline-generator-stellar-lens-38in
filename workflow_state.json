@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "brand_guidelines_agent": {
+      "agent_id": "6991b6b2ce5229bff9992db7",
+      "name": "Brand Guidelines Agent",
+      "has_image_output": true,
+      "has_voice": false,
+      "has_file_output": false,
+      "has_schedule": false
+    }
+  }
+}

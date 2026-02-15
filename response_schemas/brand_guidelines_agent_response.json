@@ -1,0 +1,196 @@
+{
+  "agent_name": "Brand Guidelines Agent",
+  "agent_id": "6991b6b2ce5229bff9992db7",
+  "description": "Analyzes theme description and reference images to generate comprehensive brand guidelines including logo usage rules, typography recommendations, brand voice & messaging, visual style direction, application examples, and a complete color palette with hex codes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "brand_name_suggestion": "string",
+    "brand_summary": "string",
+    "logo_usage": {
+      "overview": "string",
+      "spacing_rules": "string",
+      "minimum_size": "string",
+      "dos": [
+        "string"
+      ],
+      "donts": [
+        "string"
+      ]
+    },
+    "typography": {
+      "overview": "string",
+      "primary_font": "string",
+      "secondary_font": "string",
+      "heading_style": "string",
+      "body_style": "string",
+      "size_scale": [
+        {
+          "name": "string",
+          "size": "string",
+          "weight": "string",
+          "usage": "string"
+        }
+      ],
+      "guidelines": [
+        "string"
+      ]
+    },
+    "brand_voice": {
+      "overview": "string",
+      "tone_descriptors": [
+        "string"
+      ],
+      "messaging_pillars": [
+        {
+          "pillar": "string",
+          "description": "string"
+        }
+      ],
+      "example_phrases": [
+        "string"
+      ],
+      "dos": [
+        "string"
+      ],
+      "donts": [
+        "string"
+      ]
+    },
+    "visual_style": {
+      "overview": "string",
+      "imagery_direction": "string",
+      "patterns_textures": "string",
+      "photography_style": "string",
+      "iconography_style": "string",
+      "guidelines": [
+        "string"
+      ]
+    },
+    "applications": {
+      "overview": "string",
+      "items": [
+        {
+          "application": "string",
+          "description": "string",
+          "recommendations": [
+            "string"
+          ]
+        }
+      ]
+    },
+    "color_palette": {
+      "overview": "string",
+      "colors": [
+        {
+          "name": "string",
+          "hex": "string",
+          "role": "string",
+          "usage": "string"
+        }
+      ],
+      "usage_guidelines": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "brand_name_suggestion": "sample string",
+    "brand_summary": "sample string",
+    "logo_usage": {
+      "overview": "sample string",
+      "spacing_rules": "sample string",
+      "minimum_size": "sample string",
+      "dos": [
+        "sample string"
+      ],
+      "donts": [
+        "sample string"
+      ]
+    },
+    "typography": {
+      "overview": "sample string",
+      "primary_font": "sample string",
+      "secondary_font": "sample string",
+      "heading_style": "sample string",
+      "body_style": "sample string",
+      "size_scale": [
+        {
+          "name": "sample string",
+          "size": "sample string",
+          "weight": "sample string",
+          "usage": "sample string"
+        }
+      ],
+      "guidelines": [
+        "sample string"
+      ]
+    },
+    "brand_voice": {
+      "overview": "sample string",
+      "tone_descriptors": [
+        "sample string"
+      ],
+      "messaging_pillars": [
+        {
+          "pillar": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "example_phrases": [
+        "sample string"
+      ],
+      "dos": [
+        "sample string"
+      ],
+      "donts": [
+        "sample string"
+      ]
+    },
+    "visual_style": {
+      "overview": "sample string",
+      "imagery_direction": "sample string",
+      "patterns_textures": "sample string",
+      "photography_style": "sample string",
+      "iconography_style": "sample string",
+      "guidelines": [
+        "sample string"
+      ]
+    },
+    "applications": {
+      "overview": "sample string",
+      "items": [
+        {
+          "application": "sample string",
+          "description": "sample string",
+          "recommendations": [
+            "sample string"
+          ]
+        }
+      ]
+    },
+    "color_palette": {
+      "overview": "sample string",
+      "colors": [
+        {
+          "name": "sample string",
+          "hex": "sample string",
+          "role": "sample string",
+          "usage": "sample string"
+        }
+      ],
+      "usage_guidelines": [
+        "sample string"
+      ]
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
